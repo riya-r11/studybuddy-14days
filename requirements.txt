@@ -1,0 +1,6 @@
+langchain
+langchain-groq
+python-dotenv
+
+# install these dependencies with :
+# pip install -r requirements.txt
