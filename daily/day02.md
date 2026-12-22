@@ -36,7 +36,7 @@ Successfully set up a clean Python workspace, understood the basics of LangChain
 - Create requirements.txt for dependencies.
 
 ## 📁 Added following files to the repository
-
+```text
 studybuddy-14days/
 │
 ├── daily/
@@ -49,7 +49,7 @@ studybuddy-14days/
 ├── .gitignore
 ├── practice.py
 └── requirements.txt
-
+```
 
 ## 🔐 Security Reminder
 Never upload the actual .env file or API keys to GitHub. Keep secrets private and use .env.example to show the required environment variable names.
